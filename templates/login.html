@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Prihlásenie do web aplikácie</title>
+</head>
+<body>
+    <h2>Prihlásenie</h2>
+    {% if error %}
+        <p style="color: red">{{error}}</p>
+    {% endif %}
+    <form action="/web-login" method="post">
+        <div>
+            <label>Meno:</label>
+            <input type="text" name="username" required>
+        </div><br>
+        <div>
+            <label>Heslo:</label>
+            <input type="password" name="password" required>
+        </div>
+        <br>
+        <button type="submit">Prihlásiť sa</button>
+    </form>
+</body>
+</html>
